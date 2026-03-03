@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitBridge - Платформа тренера и клиента</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand__dot"></span>
+          <div>
+            <h1>FitBridge</h1>
+            <p>Тренер и клиент в одном ритме</p>
+          </div>
+        </div>
+        <nav id="navTabs" class="nav"></nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2 id="roleTitle"></h2>
+            <p id="roleSubtitle"></p>
+          </div>
+          <div class="role-switch">
+            <label for="roleSelect">Роль</label>
+            <select id="roleSelect">
+              <option value="guest">Гость (без входа)</option>
+              <option value="athlete">Спортсмен</option>
+              <option value="trainer">Тренер</option>
+              <option value="admin">Администратор</option>
+            </select>
+          </div>
+        </header>
+
+        <section id="kpiGrid" class="kpi-grid"></section>
+        <section id="contentGrid" class="content-grid"></section>
+      </main>
+    </div>
+
+    <template id="cardTemplate">
+      <article class="card"></article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
